@@ -1,0 +1,4 @@
+# created when the notebook runs
+*.joblib
+.ipynb_checkpoints/
+__pycache__/
